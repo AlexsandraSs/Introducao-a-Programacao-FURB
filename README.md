@@ -1,6 +1,6 @@
 # Introdução à Programação — FURB
 
-Repositório com exercícios e projetos desenvolvidos durante o primeiro semestre da disciplina de **Introdução à Programação**, do curso de Bacharelado em Ciência da Computação da Universidade Regional de Blumenau (FURB).
+Repositório com exercícios desenvolvidos durante o primeiro semestre da disciplina de **Introdução à Programação**, do curso de Bacharelado em Ciência da Computação da Universidade Regional de Blumenau (FURB).
 
 O objetivo deste repositório é registrar minha evolução no aprendizado de programação, praticar conceitos fundamentais e desenvolver minha lógica de resolução de problemas utilizando Java.
 
@@ -18,11 +18,19 @@ Os exercícios estão organizados por unidade de estudo:
 
 ## 💻 Projetos desenvolvidos
 
+Além dos exercícios da disciplina, desenvolvi projetos práticos em Java, que possuem repositórios próprios:
+
 ### ⚓ Batalha Naval
-Projeto desenvolvido como trabalho final da disciplina. Consiste em um jogo de batalha naval executado no terminal, com tabuleiro, posicionamento de navios, ataques e sistema de pontuação.
+
+Trabalho final da disciplina, desenvolvido em Java. Consiste em um jogo executado no terminal, com tabuleiro, posicionamento de navios, ataques e sistema de pontuação.
+
+🔗 [Acessar repositório — Batalha Naval](https://github.com/AlexsandraSs/Batalha-Naval-Java)
 
 ### ❌ Jogo da Velha
-Projeto extra desenvolvido em Java, com a implementação do clássico jogo da velha.
+
+Projeto extra desenvolvido em Java a partir de uma atividade opcional proposta durante a disciplina. Implementa o clássico jogo da velha, com partidas entre jogador e computador.
+
+🔗 [Acessar repositório — Jogo da Velha](https://github.com/AlexsandraSs/Jogo-da-Velha-Java)
 
 ## 🛠️ Tecnologias e ferramentas
 
